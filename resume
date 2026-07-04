@@ -1,0 +1,272 @@
+%-------------------------
+% Resume in Latex
+% Author : Abey George
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\usepackage{graphicx}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+\usepackage{ragged2e} 
+\usepackage{enumitem} % for custom list formatting
+
+\RequirePackage{tikz}
+\RequirePackage{xcolor}
+\RequirePackage{fontawesome}
+
+
+\definecolor{cvblue}{HTML}{0E5484}
+\definecolor{black}{HTML}{130810}
+\definecolor{darkcolor}{HTML}{0F4539}
+\definecolor{cvgreen}{HTML}{3BD80D}
+\definecolor{taggreen}{HTML}{00E278}
+\definecolor{SlateGrey}{HTML}{2E2E2E}
+\definecolor{LightGrey}{HTML}{666666}
+\colorlet{name}{black}
+\colorlet{tagline}{darkcolor}
+\colorlet{heading}{darkcolor}
+\colorlet{headingrule}{cvblue}
+\colorlet{accent}{darkcolor}
+\colorlet{emphasis}{SlateGrey}
+\colorlet{body}{LightGrey}
+
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+% \pagestyle{fancy}
+% \fancyhf{}  % clear all header and footer fields
+% \fancyfoot{}
+% \renewcommand{\headrulewidth}{0pt}
+% \renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\classesList}[4]{
+    \item\small{
+        {#1 #2 #3 #4 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{\large#1} & \textbf{\small #2} \\
+      \textit{\large#3} & \textit{\small #4} \\
+      
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+
+\newcommand\sbullet[1][.5]{\mathbin{\vcenter{\hbox{\scalebox{#1}{$\bullet$}}}}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+\begin{center}
+    {\Huge \scshape Rahul Kothuri} \\
+    Tirupati, Andhra Pradesh \\
+    \small \href{tel:+917842348377}{\faPhone\ \underline{+91-7842348377}} ~
+    \href{mailto:rahulkothuri67@gmail.com}{\raisebox{-0.2\height}\faEnvelope\ \underline{rahulkothuri67@gmail.com}} ~
+    \href{https://www.linkedin.com/in/rahul-kothuri-565717186/}{\raisebox{-0.2\height}\faLinkedinSquare\ \underline{Rahul Kothuri}} ~
+    \href{https://github.com/rahulkothuri}{\raisebox{-0.2\height}\faGithub\ \underline{rahulkothuri}}
+\end{center}
+
+%-----------SUMMARY-----------
+\section{SUMMARY}
+\begin{itemize}[leftmargin=0.0in, label={}, align=parleft, itemsep=0pt, topsep=0pt]
+    \item \justifying
+    \normalsize{Results-driven Computer Science and Data Science professional with a strong foundation in software development, cloud engineering, and DevOps practices. Skilled in designing and deploying scalable applications with hands-on expertise in CI/CD pipelines, containerization. Adept at collaborating across teams, leading technical initiatives, and driving innovation through problem-solving.}
+\end{itemize}
+\vspace{-10pt}
+
+
+%-----------EDUCATION-----------
+\section{EDUCATION}
+ \resumeSubHeadingListStart
+     \resumeSubheading
+    {Mohan Babu University}{2022 -- 2026}
+    {B.Tech in Data Science - \textbf{CGPA} - \textbf{9.37}}{}
+\resumeSubHeadingListEnd
+
+%-----------PROGRAMMING SKILLS-----------
+\section{TECHNICAL SKILLS}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{\normalsize{Programming Languages:}} \normalsize{Python, Java, C, SQL, R programming} \\
+     \textbf{\normalsize{Developer Tools:}} \normalsize{VS Code, Git, GitHub, Linux, REST APIs} \\
+     \textbf{\normalsize{Cloud and DevOps Tools:}} \normalsize{AWS, Docker, Kubernetes, Terraform, Jenkins} \\
+     \textbf{\normalsize{Soft Skills:}} \normalsize{Leadership, Team Collaboration, Project Management, Communication}
+    }}
+ \end{itemize}
+ \vspace{-18pt}
+ 
+%-----------EXPERIENCE-----------
+\section{EXPERIENCE}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Shata Events Pvt Ltd}{March 2025 -- Present} 
+      {Cloud Engineer}{}
+      \resumeItemListStart
+        \resumeItem{\normalsize{Engineered a robust backend architecture for user and partner applications using \textbf{Next.js}, enabling seamless integration with \textbf{AWS services} such as DynamoDB, ECS and S3, which reduced infrastructure costs by \textbf{20\%}.}}
+        \vspace{-10pt}
+        \resumeItem{\normalsize{Implemented real-time data processing and deployment pipelines, ensuring high availability and scalability while integrating \textbf{Swagger UI} for comprehensive API documentation, streamlining development workflows.}}
+      \resumeItemListEnd  
+  \resumeSubHeadingListEnd
+\vspace{-18pt}
+
+%-----------PROJECTS---------------
+\section{PROJECTS}
+\vspace{-5pt}
+\resumeSubHeadingListStart
+
+% Project 1: Cloud Nestor
+\resumeProjectHeading
+{\href{https://github.com/rahulkothuri/AWS-Feedback-Application}{\textbf{\large{\underline{Highly Available AWS Feedback Application with Hybrid Architecture and CI/CD Pipeline}}} \href{https://github.com/rahulkothuri/AWS-Feedback-Application}
+{\raisebox{-0.1\height}\faExternalLink }}}{}
+\vspace{-10 pt}
+\resumeItemListStart
+   \resumeItem{\normalsize{Built highly available web application on AWS using EC2 Auto Scaling Groups, Application Load Balancer, Lambda functions, API Gateway, and DynamoDB with automated CI/CD pipeline via CodePipeline.}}
+    \resumeItem{\normalsize{Designed custom VPC architecture with public/private subnets across multiple AZs, implemented serverless backend for form processing and image storage in S3, achieving 99.9\% uptime with auto-scaling capabilities}}
+\resumeItemListEnd
+\vspace{-15pt}
+
+% Project 2: Safe Link
+\resumeProjectHeading
+{\href{https://github.com/rahulkothuri/SafeLink}{\textbf{\large{\underline{Safe Link: Phishing Email Detection \& Reporting System}}} \href{https://github.com/rahulkothuri/SafeLink}{\raisebox{-0.1\height}\faExternalLink }}}{}
+\vspace{-10 pt}
+\resumeItemListStart
+    \resumeItem{\normalsize{Developed a phishing email detection system using a fine-tuned \textbf{DistilBERT} model, achieving a 98\% accuracy rate in identifying phishing attempts.}}
+    \resumeItem{\normalsize{Integrated \textbf{LLMs} to analyze detection scores and generate comprehensive reports on email safety, providing tailored precautionary measures with a user-friendly front-end using \textbf{Next.js}, deployed on \textbf{Vercel}.}}
+    \resumeItem{\normalsize{\textbf{Tech Stack:} Python, DistilBERT, LLMs, Next.js, Vercel}}
+\resumeItemListEnd
+\vspace{-4pt}
+
+\resumeSubHeadingListEnd
+
+
+
+
+%-----------CERTIFICATIONS---------------
+\section{CERTIFICATIONS}
+\vspace{-10pt} % Adjusts vertical space between the heading and content
+\begin{tabularx}{\textwidth}{X X} % Two columns spanning the page width
+    \begin{itemize}[noitemsep, topsep=0pt, left=0pt]
+        \item AWS Certified Solution Architect
+        \item AWS Certified Developer Associate
+        \item AWS Certified Cloud Practitioner
+        \item AWS Certified AI Practitioner
+       
+    \end{itemize}
+    &
+    \begin{itemize}[noitemsep, topsep=0pt, left=0pt]
+        \item GitHub Foundations Certification
+        \item IBM Data Science Specialization
+        \item Oracle Data Engineer Associate
+         \item Oracle Generative AI Professional
+    \end{itemize}
+\end{tabularx}
+\vspace{-12pt}
+%-----------PUBLICATIONS---------------
+\section{PUBLICATIONS}
+\vspace{-5pt}
+    \resumeSubHeadingListStart
+        \resumeProjectHeading
+          {\textbf{Pollutants and Heavy Metals Detection in Water Samples Employing Artificial Intelligence}}{December 2024}
+          \resumeItemListStart
+            \resumeItem{\textbf{Authors:} Madhusudhan Reddy Basru, \textbf{\textit{Rahul Kothuri}}.}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+\vspace{-16pt}
+%-----------ACHIEVEMENTS---------------
+\section{ACHIEVEMENTS}
+\begin{itemize}[noitemsep, topsep=0pt, left=0pt]
+    \item Won \textbf{IBM Expert Labs National Hackathon 2025} competing against 100+ teams across India.
+    \item Appointed as \textbf{AWS Cloud Club Captain - India Region}, leading more than 1,000 students in learning AWS.
+    \item Awarded \textbf{First Place} in the \textbf{IBM Technical Project Presentation} for developing project on RAG.
+    \item Secured \textbf{First Place} in the \textbf{AI Autonomous Hackathon 2025}, for building an autonomous vehicle.
+\end{itemize}
+\vspace{-10pt} % Adjust vertical spacing before the next section
+
+
+\end{document}
